@@ -1,0 +1,12 @@
+ipykernel>=6.0
+imbalanced-learn>=0.12
+jupyterlab>=4.0
+matplotlib>=3.8
+nbclient>=0.10
+nbformat>=5.10
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+scipy>=1.13
+seaborn>=0.13
+statsmodels>=0.14
